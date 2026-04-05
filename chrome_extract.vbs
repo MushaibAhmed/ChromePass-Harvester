@@ -1,14 +1,3 @@
-' ============================================================
-' chrome_extract.vbs
-' Description : Automation wrapper for NirSoft ChromePass.exe
-'               Locates the binary in Downloads, launches it
-'               elevated, and exports saved Chrome credentials
-'               to a text file for review.
-'
-' Team        : CyberHunters
-' Context     : Offensive Security Internship - Task 03
-' Environment : Controlled lab only. Not for unauthorized use.
-' ============================================================
 
 Option Explicit
 
