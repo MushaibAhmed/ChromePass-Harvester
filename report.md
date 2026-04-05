@@ -1,8 +1,4 @@
-# Technical Report: Credentials Extraction via ChromePass
-
-**Team:** CyberHunters  
-**Submitted to:** Jafar Ali (Team Lead)  
-**Environment:** Controlled lab – authorized testing only
+# Credentials Extraction via ChromePass
 
 ---
 
